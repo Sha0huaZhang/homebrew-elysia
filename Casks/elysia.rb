@@ -1,7 +1,7 @@
 # 由发布流程手写维护：dmg 由本地构建（macOS 版没进 CI），升版本时改 version 与 sha256。
 cask "elysia" do
-  version "1.5.7"
-  sha256 "0b3695f99bdbfdcdb4cd36e0c4cf462e465582fb8891ad76dc54804cc2093716"
+  version "1.6.0"
+  sha256 "cac99e9bbc9ff327e678d81aa3da2f7b9833c0063ba3a2fca8b714ae93ec3be8"
 
   url "https://github.com/Sha0huaZhang/Elysia/releases/download/v#{version}/Elysia-#{version}.dmg"
   name "Elysia"
